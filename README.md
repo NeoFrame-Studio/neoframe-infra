@@ -54,6 +54,7 @@ docker-compose.yml
 .env
 nginx/
 volumes/
+scripts/
 ```
 
 ---
